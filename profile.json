@@ -623,17 +623,6 @@
           "type": "p",
           "muted": true,
           "text": "Several of my creative ventures began by solving small problems for the people around me. Himalayan People started as a way to connect communities near where I was born to digital markets. Festive People is a game I designed so my family could celebrate festivals together from wherever we were. Green Intelligence came from noticing that hardworking small enterprises and makers in rural communities struggled to pitch their work to funders and grant makers. It now does that for them, leaving them free to get on with their real work, which is in atoms, not digits."
-        },
-        {
-          "type": "media",
-          "items": [
-            {
-              "src": "shimla-garden.webp",
-              "alt": "In Himachal",
-              "caption": "In Himachal"
-            }
-          ],
-          "size": "small"
         }
       ]
     },
@@ -743,6 +732,18 @@
               "linkText": "YouTube"
             },
             {
+              "src": "plg-roundtable-investor-attitudes.webp",
+              "alt": "People around a long meeting table at a Policy Liaison Group roundtable, with a Sustainable Growth banner behind",
+              "caption": "Policy Liaison Group roundtable on how investor attitudes towards sustainability are evolving in 2026"
+            },
+            {
+              "type": "podcast",
+              "embed": "https://embed.podcasts.apple.com/us/podcast/intersection-of-compliance-carbon-voluntary-carbon/id1759561324?i=1000677659416",
+              "caption": "Podcast: Intersection of Compliance Carbon & Voluntary Carbon Markets. Deanna's Dialogues, Faegre Drinker (California, USA)",
+              "url": "https://podcasts.apple.com/us/podcast/intersection-of-compliance-carbon-voluntary-carbon/id1759561324?i=1000677659416",
+              "linkText": "Apple Podcasts"
+            },
+            {
               "src": "ghana-high-commission-1.webp",
               "alt": "Anuj shaking hands with a representative at the Ghana High Commission in London, beside the flag and coat of arms of Ghana",
               "caption": "Ghana High Commission, London: meeting the High Commissioner and team to discuss GreenPeople.earth's work in Ghana, nature-based climate action, and how natural assets can support local livelihoods",
@@ -750,49 +751,9 @@
               "linkText": "LinkedIn"
             },
             {
-              "src": "ghana-high-commission-2.webp",
-              "alt": "Anuj standing with a representative at the Ghana High Commission in London, beside the flag and coat of arms of Ghana",
-              "caption": "At the Ghana High Commission, London"
-            },
-            {
-              "src": "ghana-raw-cocoa.webp",
-              "alt": "Hands holding a freshly opened yellow cocoa pod, showing the white pulp inside",
-              "caption": "Tried raw cocoa for the first time, and it was awesome"
-            },
-            {
-              "src": "ghana-forest-reserve-visit.webp",
-              "alt": "Three men talking beside a motorbike on a dirt track lined with tall dry grass in Ghana",
-              "caption": "Field visit and walks in Ghana's beautiful forest reserves"
-            },
-            {
-              "src": "ghana-colleagues.webp",
-              "alt": "Anuj with three colleagues, smiling under the trees in Ghana",
-              "caption": "With some amazing new colleagues on a rewarding visit to Ghana"
-            },
-            {
-              "src": "ghana-cocoa-pods.webp",
-              "alt": "A hand reaching for ripe cocoa pods growing on the trunk of a tree",
-              "caption": "Cocoa pods ripening on the tree, Ghana"
-            },
-            {
-              "src": "ghana-cocoa-plantation.webp",
-              "alt": "Cocoa trees with yellow pods on their trunks, in a shaded plantation carpeted with fallen leaves",
-              "caption": "Forest reserves and cocoa plantations, Ghana"
-            },
-            {
-              "src": "ghana-red-cross-accra.webp",
-              "alt": "Group of eight people standing outside the Ghana Red Cross Society National Headquarters",
-              "caption": "With the Ghana Red Cross team in Accra"
-            },
-            {
-              "src": "afrp9-roundtable.webp",
-              "alt": "Listening during a roundtable discussion",
-              "caption": "Roundtable at AfRP-9, Windhoek"
-            },
-            {
-              "src": "greenpeople-stand.webp",
-              "alt": "The GreenPeople.earth team at their stand at ExCeL London",
-              "caption": "GreenPeople.earth team exhibiting at ExCeL London"
+              "src": "davos-roundtable.webp",
+              "alt": "Participants seated at tables listening to a speaker beside a screen in Davos",
+              "caption": "Roundtable discussion in Davos"
             },
             {
               "src": "helsinki-global-growth-circular-futures.webp",
@@ -800,46 +761,19 @@
               "caption": "University of Helsinki, Global Growth & Circular Futures: on inclusive trade"
             },
             {
-              "type": "podcast",
-              "embed": "https://embed.podcasts.apple.com/us/podcast/intersection-of-compliance-carbon-voluntary-carbon/id1759561324?i=1000677659416",
-              "caption": "Deanna's Dialogues, Faegre Drinker (California, USA): navigating carbon sustainability, compliance and voluntary carbon markets",
-              "url": "https://podcasts.apple.com/us/podcast/intersection-of-compliance-carbon-voluntary-carbon/id1759561324?i=1000677659416",
-              "linkText": "Apple Podcasts"
-            },
-            {
               "src": "verbier-summit.webp",
               "alt": "At the Verbier Summit",
               "caption": "Global Sustainability and Finance Summit, Verbier, Switzerland"
             },
             {
-              "src": "afrp9-podium.webp",
-              "alt": "Speaking at a podium at the Africa Regional Platform for Disaster Risk Reduction",
-              "caption": "UNDRR AfRP-9, Windhoek"
+              "src": "ghana-raw-cocoa.webp",
+              "alt": "Hands holding a freshly opened yellow cocoa pod, showing the white pulp inside",
+              "caption": "Tried raw cocoa for the first time, and it was awesome"
             },
             {
-              "src": "himachilli-team.webp",
-              "alt": "Four people in blue aprons holding Himachilli sauces and preserves, with forested hills behind",
-              "caption": "With the Himachilli team in Himachal"
-            },
-            {
-              "src": "field-visit.webp",
-              "alt": "Group photo with the Red Cross team outside the Forestry Department in Ghana",
-              "caption": "With the Red Cross team in Ghana, after a meeting with the Forestry Department"
-            },
-            {
-              "src": "tree-planting.webp",
-              "alt": "Kneeling beside a planted tree marked E6 at a tree-planting site near Accra, Ghana",
-              "caption": "Field visit to a tree-planting site near Accra"
-            },
-            {
-              "src": "escp-lecture.webp",
-              "alt": "Anuj giving a talk to undergraduate students in a lecture theatre",
-              "caption": "Talk delivered to undergraduates at ESCP Business School, London"
-            },
-            {
-              "src": "afrp9-namibia-session.webp",
-              "alt": "At AfRP-9 in Windhoek",
-              "caption": "AfRP-9, Windhoek: technology for creating natural assets in Africa. UN Office for Disaster Risk Reduction and the African Union Commission"
+              "src": "davos-rail-viaduct.webp",
+              "alt": "Red train crossing a curved stone viaduct into a tunnel in a cliff, with pine forest above",
+              "caption": "The mountain railway on the Davos trip, Switzerland"
             },
             {
               "src": "impact-week-singapore-2025.webp",
@@ -847,14 +781,39 @@
               "caption": "Impact Week 2025, Singapore: panel on impact measurement"
             },
             {
-              "src": "march-for-men-london.webp",
-              "alt": "On the Prostate Cancer UK 20 km walk",
-              "caption": "On the Prostate Cancer UK 20 km walk, London"
+              "src": "escp-lecture.webp",
+              "alt": "Anuj giving a talk to undergraduate students in a lecture theatre",
+              "caption": "Talk delivered to undergraduates at ESCP Business School, London"
             },
             {
-              "src": "cambridge.webp",
-              "alt": "In Cambridge",
-              "caption": "In Cambridge, between sessions"
+              "src": "ghana-red-cross-accra.webp",
+              "alt": "Group of eight people standing outside the Ghana Red Cross Society National Headquarters",
+              "caption": "With the Ghana Red Cross team in Accra"
+            },
+            {
+              "src": "ghana-forest-reserve-visit.webp",
+              "alt": "Three men talking beside a motorbike on a dirt track lined with tall dry grass in Ghana",
+              "caption": "Field visit and walks in Ghana's beautiful forest reserves"
+            },
+            {
+              "src": "davos-street.webp",
+              "alt": "Busy snowy street in Davos at dusk, with a Davos Klosters banner on a lamp post",
+              "caption": "Davos at dusk"
+            },
+            {
+              "src": "afrp9-podium.webp",
+              "alt": "Speaking at a podium at the Africa Regional Platform for Disaster Risk Reduction",
+              "caption": "UNDRR AfRP-9, Windhoek"
+            },
+            {
+              "src": "greenpeople-stand.webp",
+              "alt": "The GreenPeople.earth team at their stand at ExCeL London",
+              "caption": "GreenPeople.earth team exhibiting at ExCeL London"
+            },
+            {
+              "src": "ghana-colleagues.webp",
+              "alt": "Anuj with three colleagues, smiling under the trees in Ghana",
+              "caption": "With some amazing new colleagues on a rewarding visit to Ghana"
             },
             {
               "src": "kayak-london.webp",
@@ -862,14 +821,64 @@
               "caption": "Kayaking on a London canal"
             },
             {
+              "src": "cambridge.webp",
+              "alt": "In Cambridge",
+              "caption": "In Cambridge, between sessions"
+            },
+            {
+              "src": "afrp9-roundtable.webp",
+              "alt": "Listening during a roundtable discussion",
+              "caption": "Roundtable at AfRP-9, Windhoek"
+            },
+            {
+              "src": "ghana-cocoa-plantation.webp",
+              "alt": "Cocoa trees with yellow pods on their trunks, in a shaded plantation carpeted with fallen leaves",
+              "caption": "Forest reserves and cocoa plantations, Ghana"
+            },
+            {
+              "src": "ghana-high-commission-2.webp",
+              "alt": "Anuj standing with a representative at the Ghana High Commission in London, beside the flag and coat of arms of Ghana",
+              "caption": "At the Ghana High Commission, London"
+            },
+            {
+              "src": "himachilli-team.webp",
+              "alt": "Four people in blue aprons holding Himachilli sauces and preserves, with forested hills behind",
+              "caption": "With the Himachilli team in Himachal"
+            },
+            {
+              "src": "march-for-men-london.webp",
+              "alt": "On the Prostate Cancer UK 20 km walk",
+              "caption": "On the Prostate Cancer UK 20 km walk, London"
+            },
+            {
+              "src": "afrp9-namibia-session.webp",
+              "alt": "At AfRP-9 in Windhoek",
+              "caption": "AfRP-9, Windhoek: technology for creating natural assets in Africa. UN Office for Disaster Risk Reduction and the African Union Commission"
+            },
+            {
+              "src": "field-visit.webp",
+              "alt": "Group photo with the Red Cross team outside the Forestry Department in Ghana",
+              "caption": "With the Red Cross team in Ghana, after a meeting with the Forestry Department"
+            },
+            {
               "src": "kite.webp",
               "alt": "Flying a kite on a grassy clifftop while hiking along the English coast",
               "caption": "Hiking along the English coast"
             },
             {
+              "src": "tree-planting.webp",
+              "alt": "Kneeling beside a planted tree marked E6 at a tree-planting site near Accra, Ghana",
+              "caption": "Field visit to a tree-planting site near Accra"
+            },
+            {
               "src": "afrp9-namibia-speaker.webp",
               "alt": "AfRP-9 speaker card",
               "caption": "AfRP-9, Windhoek, Namibia: 'Is Nature Africa's Secret Weapon in the Fight Against Climate Change?', 24 October 2024"
+            },
+            {
+              "src": "ghana-cocoa-pods.webp",
+              "alt": "A hand reaching for ripe cocoa pods growing on the trunk of a tree",
+              "caption": "Cocoa pods ripening on the tree, Ghana"
             },
             {
               "src": "shimla-garden.webp",
