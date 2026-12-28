@@ -816,9 +816,9 @@
               "caption": "With some amazing new colleagues on a rewarding visit to Ghana"
             },
             {
-              "src": "kayak-london.webp",
-              "alt": "Paddling an orange kayak past a narrowboat",
-              "caption": "Kayaking on a London canal"
+              "src": "hyde-park-autumn.webp",
+              "alt": "Low sun shining through mist and bare trees in Hyde Park, casting long shadows across the grass",
+              "caption": "Autumn walks in Hyde Park, London"
             },
             {
               "src": "cambridge.webp",
@@ -879,6 +879,11 @@
               "src": "ghana-cocoa-pods.webp",
               "alt": "A hand reaching for ripe cocoa pods growing on the trunk of a tree",
               "caption": "Cocoa pods ripening on the tree, Ghana"
+            },
+            {
+              "src": "kayak-london.webp",
+              "alt": "Paddling an orange kayak past a narrowboat",
+              "caption": "Kayaking on a London canal"
             },
             {
               "src": "shimla-garden.webp",
